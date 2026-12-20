@@ -1,6 +1,6 @@
 ﻿# Road Rash Trilogy VR
 
-Road Rash, Road Rash II and Road Rash 3 for the Sega Genesis, rebuilt in C from the cartridges and brought into VR
+Full decompilations of all three Sega Genesis games, Road Rash, Road Rash II and Road Rash 3: each game's code decompiled from its cartridge and rebuilt in C, then brought into VR
 by Game Or Die. Ride from the seat or from behind the bike, swing at the other riders, lean to steer, and pick your
 race from a biker bar. It plays flat on a monitor too.
 
