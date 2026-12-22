@@ -16,7 +16,8 @@ race from a biker bar. It plays flat on a monitor too.
 
 ## Install
 
-One click with the Game Or Die Installer: https://gameordie.net/mods
+**The easy way (Windows):** download **[Road Rash Trilogy VR Installer.exe](https://github.com/GameOrDie007/Game-Or-Die-Installer/releases/latest/download/Road.Rash.Trilogy.VR.Installer.exe)**, double-click it and press **INSTALL**.
+On Linux? [Get the Linux beta](https://github.com/GameOrDie007/Game-Or-Die-Installer/releases/tag/linux).
 
 Or by hand: download `Road-Rash-Trilogy-VR-1.0-PCVR.zip`, unzip it, and double-click `Setup.bat`. Setup installs
 the game for you (no administrator), finds your cartridge files on the Desktop, in Documents and in Downloads, makes
